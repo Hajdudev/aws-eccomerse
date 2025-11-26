@@ -1,0 +1,48 @@
+# Node / build / distribution
+# ignore node_modules at any level
+node_modules/
+**/node_modules/
+
+# build output
+dist/
+**/dist/
+build/
+**/build/
+
+# temporary build directories
+tmp/
+**/tmp/
+.temp/
+**/.temp/
+.tmp/
+**/.tmp/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# dotenv environment variable files (sensitive)
+.env
+.env.*
+# If you want to allow .env.example, add:
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+*.iml
+
+# lockfiles (if you want to ignore per-package lockfiles, optional)
+# Uncomment only if you intentionally want to ignore nested lockfiles
+# **/package-lock.json
+# **/yarn.lock
+# **/pnpm-lock.yaml
